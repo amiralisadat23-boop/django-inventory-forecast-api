@@ -1,0 +1,1 @@
+Django==6.1.4\ndjangorestframework>=3.16,<4.0\n
