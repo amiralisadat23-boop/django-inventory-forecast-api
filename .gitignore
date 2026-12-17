@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n.venv/\nenv/\n.env\ndb.sqlite3\n.pytest_cache/\n.coverage\n
