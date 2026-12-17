@@ -39,4 +39,4 @@ class ForecastSnapshotSerializer(serializers.ModelSerializer):
     class Meta:
         model = ForecastSnapshot
         fields = "__all__"
-        read_only_fields = fields
+        read_only_fields = ["id", "generated_at", "method"]
